@@ -286,7 +286,7 @@ export default function App() {
                     <img
                       src={feature.realImg}
                       alt={feature.title}
-                      className="absolute inset-0 w-full h-full object-cover grayscale opacity-60 group-hover:scale-105 group-hover:grayscale-0 group-hover:opacity-90 transition-all duration-700"
+                      className="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:scale-105 transition-all duration-700"
                     />
                   ) : (
                     <div className={`absolute inset-0 bg-[url('https://picsum.photos/seed/${feature.img}/1200/800')] bg-cover bg-center grayscale opacity-40 group-hover:scale-105 transition-transform duration-700`}></div>
@@ -322,7 +322,7 @@ export default function App() {
                         <img
                           src={coach.img}
                           alt={coach.name}
-                          className={`absolute inset-0 w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 ${'imgScale' in coach && coach.imgScale ? coach.imgScale : 'group-hover:scale-110'} ${'imgPosition' in coach && coach.imgPosition ? coach.imgPosition : 'object-top'}`}
+                          className={`absolute inset-0 w-full h-full object-cover opacity-100 transition-all duration-500 ${'imgScale' in coach && coach.imgScale ? coach.imgScale : 'group-hover:scale-110'} ${'imgPosition' in coach && coach.imgPosition ? coach.imgPosition : 'object-top'}`}
                         />
                       ) : (
                         <div className={`absolute inset-0 bg-[url('https://picsum.photos/seed/coach${i}/400/400')] bg-cover bg-center grayscale opacity-60 group-hover:scale-110 transition-transform duration-500`}></div>
