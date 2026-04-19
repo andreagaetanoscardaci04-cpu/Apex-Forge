@@ -435,32 +435,11 @@ export default function App() {
         </div>
       </section>
 
-      {/* 10. Galleria Fotografica */}
-      <section className="py-24">
-        <div className="flex overflow-hidden group">
-          {[
-            { label: 'Attrezzature', img: 'gym5' },
-            { label: 'Corsi', img: 'gym6' },
-            { label: 'Lounge', img: 'gym7' },
-            { label: 'Area Esterna', img: 'gym8' },
-            { label: 'Eventi', img: 'gym9' }
-          ].map((item, i) => (
-            <div key={i} className="relative flex-1 h-[400px] min-w-[200px] overflow-hidden transition-all duration-700 hover:flex-[2] group/item">
-              <div className={`absolute inset-0 bg-[url('https://picsum.photos/seed/${item.img}/800/800')] bg-cover bg-center grayscale opacity-40 group-hover/item:grayscale-0 group-hover/item:opacity-80 transition-all duration-700`}></div>
-              <div className="absolute inset-0 bg-background/20 group-hover/item:bg-transparent transition-colors"></div>
-              <div className="absolute bottom-10 left-10 opacity-0 group-hover/item:opacity-100 transition-opacity duration-500">
-                <span className="font-label text-white text-xl tracking-widest uppercase">{item.label}</span>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* 11. Dove Siamo e Contatti */}
       <section id="contatti" className="py-24">
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-20">
-            <div className="reveal">
+            <div>
               <h2 className="text-5xl md:text-6xl mb-12">Vieni a Trovarci</h2>
               
               <div className="space-y-10">
@@ -518,18 +497,18 @@ export default function App() {
               </form>
             </div>
 
-            <div className="reveal" style={{ transitionDelay: '0.3s' }}>
-              <div className="w-full h-full min-h-[500px] bg-surface border border-primary/20 relative overflow-hidden flex items-center justify-center">
-                <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/map/1200/1200')] bg-cover bg-center grayscale opacity-30"></div>
-                <div className="relative z-10 flex flex-col items-center">
-                  <div className="w-16 h-16 rounded-full bg-primary flex items-center justify-center text-background animate-pulse mb-4">
-                    <MapPin size={32} />
-                  </div>
-                  <div className="bg-background/80 backdrop-blur-md p-4 border border-primary/30 text-center">
-                    <div className="font-label tracking-widest mb-1">APEX FORGE</div>
-                    <div className="text-xs text-text-secondary">Cagliari, Via Roma 42</div>
-                  </div>
-                </div>
+            <div>
+              <div className="w-full min-h-[500px] border border-primary/20 overflow-hidden">
+                <iframe
+                  title="Apex Forge - Via Roma 42, Cagliari"
+                  src="https://maps.google.com/maps?q=Via+Roma+42,+Cagliari,+Sardegna&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  width="100%"
+                  height="500"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
               </div>
             </div>
           </div>
